@@ -7,6 +7,7 @@
 Exploiters rarely need to beat Roblox's anti-cheat. They call your RemoteEvents with values your UI would never send: a negative price, an item that doesn't exist, a CFrame full of NaN. Roblox can't block that for you, because only your game knows what a valid call looks like.
 
 Hardline Lite shows you which remotes are exposed and checks every call on the server before your code runs.
+**[Try the live demo on Roblox](https://www.roblox.com/games/119414869068767):** attack a game protected by Hardline and watch every exploit get blocked on the server.
 
 ## What it does
 
@@ -131,7 +132,7 @@ Hardline Pro is the same code plus four modules. Upgrading is just replacing the
 - **Honeypots:** decoy remotes that catch exploiters with certainty.
 - **Secure purchases:** server-side prices, double-spend protection and automatic refunds.
 
-Coming soon on BuiltByBit.
+**[Get Hardline Pro on BuiltByBit](https://builtbybit.com/resources/hardline-pro-server-side-anti-exploit.138633/)**
 
 ## License and credits
 
