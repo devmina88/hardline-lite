@@ -8,7 +8,7 @@
 
 local Players = game:GetService("Players")
 
-local PRO_URL = "https://builtbybit.com" -- TODO: replace with the Hardline Pro listing URL
+local PRO_URL = "https://builtbybit.com/resources/hardline-pro-server-side-anti-exploit.138633/"
 
 local function optionalRequire(name: string): any
 	local module = script:FindFirstChild(name)
